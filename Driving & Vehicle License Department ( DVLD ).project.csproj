@@ -1,0 +1,858 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{293EF20E-FA0C-4A31-92C4-E31CB26605BF}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>Driving___Vehicle_License_Department___DVLD__.project</RootNamespace>
+    <AssemblyName>Driving &amp; Vehicle License Department %28 DVLD %29.project</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Class2.cs" />
+    <Compile Include="clsGlobal.cs" />
+    <Compile Include="ctslApplicationInfo.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ctslApplicationInfo.Designer.cs">
+      <DependentUpon>ctslApplicationInfo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ctslChangePassword.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ctslChangePassword.Designer.cs">
+      <DependentUpon>ctslChangePassword.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ctslDriverIntertaionalLicenseInfo.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ctslDriverIntertaionalLicenseInfo.Designer.cs">
+      <DependentUpon>ctslDriverIntertaionalLicenseInfo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ctslDriverLicenseInfo.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ctslDriverLicenseInfo.Designer.cs">
+      <DependentUpon>ctslDriverLicenseInfo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ctslDriverLicenseInfoWithFilter.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ctslDriverLicenseInfoWithFilter.Designer.cs">
+      <DependentUpon>ctslDriverLicenseInfoWithFilter.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ctslPersonCardwithFilter.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ctslPersonCardwithFilter.Designer.cs">
+      <DependentUpon>ctslPersonCardwithFilter.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ctslUserInfoDetails.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ctslUserInfoDetails.Designer.cs">
+      <DependentUpon>ctslUserInfoDetails.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form10.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form10.Designer.cs">
+      <DependentUpon>Form10.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form11.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form11.Designer.cs">
+      <DependentUpon>Form11.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form12.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form12.Designer.cs">
+      <DependentUpon>Form12.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form13.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form13.Designer.cs">
+      <DependentUpon>Form13.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form14.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form14.Designer.cs">
+      <DependentUpon>Form14.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form15.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form15.Designer.cs">
+      <DependentUpon>Form15.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form16.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form16.Designer.cs">
+      <DependentUpon>Form16.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form17.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form17.Designer.cs">
+      <DependentUpon>Form17.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form18.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form18.Designer.cs">
+      <DependentUpon>Form18.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form19.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form19.Designer.cs">
+      <DependentUpon>Form19.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form2.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form2.Designer.cs">
+      <DependentUpon>Form2.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form20.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form20.Designer.cs">
+      <DependentUpon>Form20.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form21.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form21.Designer.cs">
+      <DependentUpon>Form21.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form22.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form22.Designer.cs">
+      <DependentUpon>Form22.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form23.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form23.Designer.cs">
+      <DependentUpon>Form23.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form24.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form24.Designer.cs">
+      <DependentUpon>Form24.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form25.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form25.Designer.cs">
+      <DependentUpon>Form25.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form26.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form26.Designer.cs">
+      <DependentUpon>Form26.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form27.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form27.Designer.cs">
+      <DependentUpon>Form27.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form28.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form28.Designer.cs">
+      <DependentUpon>Form28.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form29.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form29.Designer.cs">
+      <DependentUpon>Form29.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form3.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form3.Designer.cs">
+      <DependentUpon>Form3.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form30.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form30.Designer.cs">
+      <DependentUpon>Form30.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form31.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form31.Designer.cs">
+      <DependentUpon>Form31.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form32.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form32.Designer.cs">
+      <DependentUpon>Form32.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form33.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form33.Designer.cs">
+      <DependentUpon>Form33.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form4.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form4.Designer.cs">
+      <DependentUpon>Form4.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form5.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form5.Designer.cs">
+      <DependentUpon>Form5.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form6.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form6.Designer.cs">
+      <DependentUpon>Form6.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form7.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form7.Designer.cs">
+      <DependentUpon>Form7.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form8.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form8.Designer.cs">
+      <DependentUpon>Form8.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form9.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form9.Designer.cs">
+      <DependentUpon>Form9.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Login.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Login.Designer.cs">
+      <DependentUpon>Login.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="ShowPersonDetails.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ShowPersonDetails.Designer.cs">
+      <DependentUpon>ShowPersonDetails.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="ctslApplicationInfo.resx">
+      <DependentUpon>ctslApplicationInfo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ctslChangePassword.resx">
+      <DependentUpon>ctslChangePassword.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ctslDriverIntertaionalLicenseInfo.resx">
+      <DependentUpon>ctslDriverIntertaionalLicenseInfo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ctslDriverLicenseInfo.resx">
+      <DependentUpon>ctslDriverLicenseInfo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ctslDriverLicenseInfoWithFilter.resx">
+      <DependentUpon>ctslDriverLicenseInfoWithFilter.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ctslPersonCardwithFilter.resx">
+      <DependentUpon>ctslPersonCardwithFilter.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ctslUserInfoDetails.resx">
+      <DependentUpon>ctslUserInfoDetails.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form10.resx">
+      <DependentUpon>Form10.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form11.resx">
+      <DependentUpon>Form11.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form12.resx">
+      <DependentUpon>Form12.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form13.resx">
+      <DependentUpon>Form13.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form14.resx">
+      <DependentUpon>Form14.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form15.resx">
+      <DependentUpon>Form15.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form16.resx">
+      <DependentUpon>Form16.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form17.resx">
+      <DependentUpon>Form17.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form18.resx">
+      <DependentUpon>Form18.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form19.resx">
+      <DependentUpon>Form19.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form2.resx">
+      <DependentUpon>Form2.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form20.resx">
+      <DependentUpon>Form20.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form21.resx">
+      <DependentUpon>Form21.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form22.resx">
+      <DependentUpon>Form22.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form23.resx">
+      <DependentUpon>Form23.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form24.resx">
+      <DependentUpon>Form24.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form25.resx">
+      <DependentUpon>Form25.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form26.resx">
+      <DependentUpon>Form26.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form27.resx">
+      <DependentUpon>Form27.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form28.resx">
+      <DependentUpon>Form28.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form29.resx">
+      <DependentUpon>Form29.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form3.resx">
+      <DependentUpon>Form3.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form30.resx">
+      <DependentUpon>Form30.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form31.resx">
+      <DependentUpon>Form31.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form32.resx">
+      <DependentUpon>Form32.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form33.resx">
+      <DependentUpon>Form33.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form4.resx">
+      <DependentUpon>Form4.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form5.resx">
+      <DependentUpon>Form5.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form6.resx">
+      <DependentUpon>Form6.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form7.resx">
+      <DependentUpon>Form7.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form8.resx">
+      <DependentUpon>Form8.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form9.resx">
+      <DependentUpon>Form9.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Login.resx">
+      <DependentUpon>Login.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="ShowPersonDetails.resx">
+      <DependentUpon>ShowPersonDetails.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="app.manifest" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\DVLD wallpaper-01.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\DVLD login wallpaper 1-01.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\DVLD icons 5-01.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\DVLD icons 3-01.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\DVLD icons 11-01.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\DVLD icons 4-01.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\DVLD icons 7-01.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\DVLD icons application-01.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\DVLD icons driver-01.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\DVLD icons user-01.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\DVLD icons account setting-01.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\DVLD icons people2-01.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\DVLD icons application x-01.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\DVLD icons people x-01.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\DVLD icons driver x-01.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\DVLD icons user x-01.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\DVLD icons account setting x-01.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\DVLD wallpaper3-01.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\DVLD wallpaper done 1-01.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\DVLD wallpaper done system-01.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\DVLD wallpaper done system 2-01.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\DVLD icons done peopleG-01.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\DVLD icons done-01.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\DVLD icons done button-01.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\DVLD icons done add-01.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\DVLD icons done add2-01.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-add-male-user-group-50.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-cancel-24.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-record-30.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\DVLD Business Layer\DVLD Business Layer.csproj">
+      <Project>{a9ae0f24-1a28-4868-83bc-6b990365feee}</Project>
+      <Name>DVLD Business Layer</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-add-male-user-group-501.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-add-50.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-save-50.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-save-501.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-save-100.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-save-24.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-id-24.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-name-24.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-id-24 %281%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-birth-date-24.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-gender-24.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-phone-24.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-email-24.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-country-24.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-address-24.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-edit-50.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-phone-50 %281%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-email-241.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-add-user-100.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-add-user-24.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-details-24.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\man icon e-01.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\woman icon-01.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-send-email-24.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\DVLD login wallpaper new-01.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\DVLD login wallpaper f-01.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\DVLD background-01.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-edit-user-48.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-user-details-50.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\DVLD login wallpaper backg new-01.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\DVLD login wallpaper login-01.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\DVLD login wallpaper login-011.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\DVLD login wallpaper login2-01.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\DVLD login new-01.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\DVLD login wallpaper backg login-01.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\DVLD login wallpaper backg login2-01.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\DVLD login wallpaper backg login 3-01.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-change-24.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-more-info-24.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-logout-24.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-add-user-1001.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-add-user-241.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-management-171.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\users icon-01.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-change-48.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-more-info-48.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-logout-48.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-add-user-1002.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-add-user-242.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-find-user-male-48.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-add-user-1003.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-add-user-243.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-find-user-male-24.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-add-user-244.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\DVLD login new2-01.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\DVLD login new 3-01.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\DVLD login new 4-01.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\DVLD login new 6-01.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\DVLD login done-01.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\DVLD login done 1-01.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-next-48.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-next-24.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-change-241.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-show-password-24.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-show-password-241.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-eye-24.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-eye-24 %281%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-hide-24.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-manage-24.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-manage-58.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-driver-license-58.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-edit-501.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-detain-58.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-test-58.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-title-24.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-money-24.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-manage-241.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\DVLD Application Type icon-01.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\DVLD Manage Tset icon-01.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-car-insurance-50.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-date-24.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\manage application-01.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\manage test-01.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\loacl-01.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\add local-01.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\loacl add-01.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\loacl 3-01.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\local add app-01.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\edit local-01.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\edit local 2-01.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-delete-100.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-test-24.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-create-24.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-card-24.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-contact-24.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-status-24.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\DVLD icons done 8-01.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\DVLD icons done 22-01.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\DVLD icons done 00-01.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\DVLD icons done 33-01.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\DVLD icons done 55-01.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\DVLD icons done 77-01.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
